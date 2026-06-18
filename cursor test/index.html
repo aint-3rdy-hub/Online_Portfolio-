@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Professional portfolio website">
+    <title>Portfolio - Victoriano B. Abena III</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Syncopate:wght@700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="#home" class="logo" aria-label="Home"></a>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <button class="mobile-menu-btn" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-content motion-group" data-motion-base="0.15" data-motion-stagger="0.07">
+                <p class="hero-subtitle motion-text">Hello, I'm</p>
+                <h1 class="hero-title motion-text">Victoriano B. Abena III</h1>
+                <h2 class="hero-role motion-text motion-text-light">Software Engineer | AI & Automation Solutions Developer | Technical Team Leader</h2>
+                <p class="hero-description motion-text motion-text-light">
+                    Software Engineer specializing in the development of web applications, AI-powered solutions, and business automation systems. Experienced in leading development teams, overseeing software testing and quality assurance, and delivering scalable technology solutions that improve efficiency, productivity, and user experience.
+                </p>
+                <div class="hero-buttons motion-text">
+                    <a href="#projects" class="btn btn-primary">View My Work</a>
+                    <a href="#contact" class="btn btn-secondary">Contact Me</a>
+                </div>
+                <div class="hero-social motion-text">
+                    <a href="https://www.linkedin.com/in/victoriano-iii-abena-39b57a356" target="_blank" aria-label="LinkedIn">LinkedIn</a>
+                    <a href="https://github.com/aint-3rdy-hub" target="_blank" aria-label="GitHub" rel="noopener">GitHub</a>
+                </div>
+            </div>
+            <div class="hero-image motion-text" data-motion-delay="0.45">
+                <div class="hero-profile-swap">
+                    <img src="assets/images/profile.png" alt="Victoriano B. Abena III" class="hero-profile-img hero-profile-img--default">
+                    <img src="assets/images/profile-hover.png" alt="Victoriano B. Abena III" class="hero-profile-img hero-profile-img--hover">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title motion-text" data-motion-delay="0.15">About Me</h2>
+            <div class="about-content">
+                <div class="about-text motion-group" data-motion-base="0.15" data-motion-stagger="0.06">
+                    <p class="motion-text">
+                        I'm Theo, a Software Engineer and Technical Team Leader passionate about building practical digital solutions that solve real-world problems. My experience spans full-stack web development, AI-powered automation, networking, cybersecurity fundamentals, and system design, allowing me to bridge the gap between technology and business needs.
+                    </p>
+                    <p class="motion-text">
+                        I enjoy leading projects from concept to deployment, transforming ideas into scalable applications that improve efficiency and user experience. Whether developing management systems, automating workflows, designing network infrastructures, or integrating AI solutions, I focus on creating technology that delivers measurable impact.
+                    </p>
+                    <p class="motion-text">
+                        As a student leader and developer, I continuously challenge myself to learn, adapt, and innovate. My goal is not just to write code, but to build solutions that empower organizations, communities, and the people who use them.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+        <div class="container tech-stack-container">
+            <header class="tools-stack-header">
+                <h2 class="tools-stack-title motion-text" data-motion-delay="0.15">Tools &amp; Stack</h2>
+                <span class="tools-stack-divider motion-text motion-divider" data-motion-delay="0.22" aria-hidden="true"></span>
+            </header>
+            <div class="tools-stack-grid" id="toolsStackGrid"></div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="projects-wrapper">
+            <h2 class="projects-heading motion-text" data-motion-delay="0.15">My Work</h2>
+            <p class="projects-scroll-hint motion-text motion-text-light" data-motion-delay="0.22">Scroll sideways to explore projects</p>
+            <div class="projects-showcase" id="projectsTrack">
+                <!-- Project 01 -->
+                <article class="project-strip project-strip--info-top motion-text" data-motion-delay="0.28">
+                    <div class="project-strip-info">
+                        <div class="project-strip-header">
+                            <span class="project-number">01</span>
+                            <div class="project-strip-titles">
+                                <h3>VERTEXOPS SOLUTIONS</h3>
+                                <p class="project-subtitle">Enterprise Network Design & Configuration</p>
+                            </div>
+                        </div>
+                        <div class="project-tools">
+                            <span class="project-tools-label">Tools and features</span>
+                            <p>Cisco Packet Tracer, VLAN, Routing, Switching, Firewall, VPN, Network Security</p>
+                        </div>
+                        <button type="button" class="project-open-btn" onclick="openModal('project1')">View Project</button>
+                    </div>
+                    <div class="project-strip-image" onclick="openModal('project1')" role="button" tabindex="0" aria-label="View VERTEXOPS SOLUTIONS project">
+                        <img src="assets/images/network-topology-1.png" alt="VertexOps Solutions network topology">
+                    </div>
+                </article>
+
+                <!-- Project 02 -->
+                <article class="project-strip project-strip--image-top motion-text" data-motion-delay="0.35">
+                    <div class="project-strip-image" onclick="openModal('project2')" role="button" tabindex="0" aria-label="View Room Management System project">
+                        <img src="assets/images/room-management-system.png" alt="Room Management System dashboard">
+                    </div>
+                    <div class="project-strip-info">
+                        <div class="project-strip-header">
+                            <span class="project-number">02</span>
+                            <div class="project-strip-titles">
+                                <h3>Room Management System</h3>
+                                <p class="project-subtitle">Secure Room Scheduling Platform — PUPPQ</p>
+                            </div>
+                        </div>
+                        <div class="project-tools">
+                            <span class="project-tools-label">Tools and features</span>
+                            <p>HTML, Python, ACL, Real-time Occupancy Monitoring, Schedule Visualization</p>
+                        </div>
+                        <button type="button" class="project-open-btn" onclick="openModal('project2')">View Project</button>
+                    </div>
+                </article>
+
+                <!-- Project 03 -->
+                <article class="project-strip project-strip--info-top motion-text" data-motion-delay="0.42">
+                    <div class="project-strip-info">
+                        <div class="project-strip-header">
+                            <span class="project-number">03</span>
+                            <div class="project-strip-titles">
+                                <h3>Multi-Region Web App</h3>
+                                <p class="project-subtitle">Scalable Cloud Deployment Project</p>
+                            </div>
+                        </div>
+                        <div class="project-tools">
+                            <span class="project-tools-label">Tools and features</span>
+                            <p>AWS App Runner, GitHub, Multi-region Architecture, CI/CD Deployment</p>
+                        </div>
+                        <button type="button" class="project-open-btn" onclick="openModal('project3')">View Project</button>
+                    </div>
+                    <div class="project-strip-image" onclick="openModal('project3')" role="button" tabindex="0" aria-label="View Multi-Region Web Application project">
+                        <img src="assets/images/multi-region-app-runner.png" alt="Multi-region AWS App Runner deployment">
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="experience">
+        <div class="container experience-container">
+            <header class="experience-header">
+                <h2 class="experience-heading motion-text" data-motion-delay="0.15">Experience</h2>
+                <p class="experience-intro motion-text motion-text-light" data-motion-delay="0.22">
+                    Building skills across software development, network infrastructure, and technical leadership — from classroom projects to professional-ready systems.
+                </p>
+            </header>
+
+            <div class="exp-timeline" id="expTimeline">
+                <div class="exp-timeline-rail" aria-hidden="true">
+                    <div class="exp-timeline-line-bg"></div>
+                    <div class="exp-timeline-line-fill" id="expTimelineFill"></div>
+                </div>
+
+                <!-- 2025 — Work Experience -->
+                <div class="exp-year-group" data-year="2025">
+                    <div class="exp-year-marker motion-text" data-motion-delay="0.15">
+                        <span class="exp-year-dot"></span>
+                        <span class="exp-year-label">2025</span>
+                    </div>
+                    <div class="exp-year-content">
+                        <article class="exp-card motion-text" data-motion-delay="0.2" data-accent="purple">
+                            <header class="exp-card-header">
+                                <span class="exp-card-dot"></span>
+                                <h3 class="exp-card-title">[UNDER REVIEW: Job Title]</h3>
+                                <span class="exp-card-badge">Work</span>
+                            </header>
+                            <p class="exp-card-desc">[UNDER REVIEW: Company Name] — [UNDER REVIEW: Key responsibility or achievement 1]</p>
+                        </article>
+                        <article class="exp-card motion-text" data-motion-delay="0.26" data-accent="orange">
+                            <header class="exp-card-header">
+                                <span class="exp-card-dot"></span>
+                                <h3 class="exp-card-title">[UNDER REVIEW: Job Title]</h3>
+                                <span class="exp-card-badge">Work</span>
+                            </header>
+                            <p class="exp-card-desc">[UNDER REVIEW: Company Name] — [UNDER REVIEW: Key responsibility or achievement 1]</p>
+                        </article>
+                        <article class="exp-card motion-text" data-motion-delay="0.32" data-accent="blue">
+                            <header class="exp-card-header">
+                                <span class="exp-card-dot"></span>
+                                <h3 class="exp-card-title">[UNDER REVIEW: Job Title]</h3>
+                                <span class="exp-card-badge">Work</span>
+                            </header>
+                            <p class="exp-card-desc">[UNDER REVIEW: Company Name] — [UNDER REVIEW: Key responsibility or achievement 1]</p>
+                        </article>
+                    </div>
+                </div>
+
+                <!-- 2024 — Education -->
+                <div class="exp-year-group" data-year="2024">
+                    <div class="exp-year-marker motion-text" data-motion-delay="0.15">
+                        <span class="exp-year-dot"></span>
+                        <span class="exp-year-label">2024</span>
+                    </div>
+                    <div class="exp-year-content">
+                        <article class="exp-card motion-text" data-motion-delay="0.2" data-accent="purple">
+                            <header class="exp-card-header">
+                                <span class="exp-card-dot"></span>
+                                <h3 class="exp-card-title">Senior High School — ABM</h3>
+                                <span class="exp-card-badge">Education</span>
+                            </header>
+                            <p class="exp-card-desc">Paranaque National High School-Main · Accountancy and Business Management (2022 – 2024)</p>
+                        </article>
+                    </div>
+                </div>
+
+                <!-- 2022 — Education -->
+                <div class="exp-year-group" data-year="2022">
+                    <div class="exp-year-marker motion-text" data-motion-delay="0.15">
+                        <span class="exp-year-dot"></span>
+                        <span class="exp-year-label">2022</span>
+                    </div>
+                    <div class="exp-year-content">
+                        <article class="exp-card motion-text" data-motion-delay="0.2" data-accent="orange">
+                            <header class="exp-card-header">
+                                <span class="exp-card-dot"></span>
+                                <h3 class="exp-card-title">Junior High School</h3>
+                                <span class="exp-card-badge">Education</span>
+                            </header>
+                            <p class="exp-card-desc">Paranaque National High School-Main (2018 – 2022)</p>
+                        </article>
+                    </div>
+                </div>
+            </div>
+
+            <div class="exp-tech-pills motion-text" data-motion-delay="0.28">
+                <span class="exp-tech-pill" data-tone="purple">JavaScript</span>
+                <span class="exp-tech-pill" data-tone="blue">TypeScript</span>
+                <span class="exp-tech-pill" data-tone="cyan">Python</span>
+                <span class="exp-tech-pill" data-tone="orange">Node.js</span>
+                <span class="exp-tech-pill" data-tone="green">Cisco</span>
+                <span class="exp-tech-pill" data-tone="pink">React</span>
+            </div>
+        </div>
+
+        <div class="exp-scroll-nav" aria-label="Section navigation">
+            <button type="button" class="exp-scroll-btn" id="expScrollUp" aria-label="Go to previous section">&#8963;</button>
+            <button type="button" class="exp-scroll-btn" id="expScrollDown" aria-label="Go to next section">&#8964;</button>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title motion-text" data-motion-delay="0.15">Get In Touch</h2>
+            <div class="contact-content">
+                <div class="contact-info motion-group" data-motion-base="0.15" data-motion-stagger="0.06">
+                    <h3 class="motion-text">Let's Connect</h3>
+                    <p class="motion-text motion-text-light">
+                        I'm always open to discussing new projects, innovative ideas, collaborations, and opportunities to create meaningful solutions. Whether you have a question, a project in mind, or simply want to connect, feel free to reach out. I'd be happy to hear from you and explore how we can work together.
+                    </p>
+                    <div class="contact-details motion-text">
+                        <div class="contact-item">
+                            <span class="contact-icon">📧</span>
+                            <a href="mailto:thirdyabena@gmail.com">thirdyabena@gmail.com</a>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-icon">📱</span>
+                            <span>09683604462</span>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-icon">📍</span>
+                            <span>Paranaque, Philippines</span>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-icon">💼</span>
+                            <a href="https://www.linkedin.com/in/victoriano-iii-abena-39b57a356" target="_blank">LinkedIn</a>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-icon">🐙</span>
+                            <a href="https://github.com/aint-3rdy-hub" target="_blank" rel="noopener">GitHub</a>
+                        </div>
+                    </div>
+                </div>
+                <form class="contact-form motion-text" id="contactForm" data-motion-delay="0.28">
+                    <div class="form-group">
+                        <label for="name">Name</label>
+                        <input type="text" id="name" name="name" required placeholder="Your name">
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" required placeholder="your.email@example.com">
+                    </div>
+                    <div class="form-group">
+                        <label for="subject">Subject</label>
+                        <input type="text" id="subject" name="subject" required placeholder="Subject">
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="5" required placeholder="Your message"></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Project Modal -->
+    <div id="projectModal" class="project-modal">
+        <div class="modal-overlay" onclick="closeModal()"></div>
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeModal()" aria-label="Close modal">&times;</button>
+            <div class="modal-body">
+                <div class="modal-slideshow">
+                    <div class="slideshow-container" id="slideshowContainer">
+                        <div class="slide active">
+                            <div class="placeholder-image">
+                                <span>[UNDER REVIEW: Project Image]</span>
+                            </div>
+                        </div>
+                        <button class="slide-btn prev" id="prevSlideBtn" onclick="changeSlide(-1)">&#10094;</button>
+                        <button class="slide-btn next" id="nextSlideBtn" onclick="changeSlide(1)">&#10095;</button>
+                        <div class="slide-dots" id="slideDots"></div>
+                    </div>
+                </div>
+                <div class="modal-info">
+                    <h2 id="modalTitle">[UNDER REVIEW: Project Title]</h2>
+                    <p id="modalDescription" class="modal-description">
+                        [UNDER REVIEW: Detailed project overview]
+                    </p>
+                    <div class="modal-links">
+                        <a href="https://github.com/aint-3rdy-hub" id="modalGithubLink" target="_blank" class="btn btn-secondary" rel="noopener">GitHub</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 [UNDER REVIEW: Your Name]. All rights reserved.</p>
+            <div class="footer-social">
+                <a href="https://github.com/aint-3rdy-hub" target="_blank" aria-label="GitHub" rel="noopener">GitHub</a>
+                <a href="https://www.linkedin.com/in/victoriano-iii-abena-39b57a356" target="_blank" aria-label="LinkedIn">LinkedIn</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/js/main.js"></script>
+</body>
+</html>
